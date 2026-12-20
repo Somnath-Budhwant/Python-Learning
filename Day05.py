@@ -30,3 +30,16 @@ print(-7 % 3)
 #-7 == -3 * 3 + -7 % 3 -> -7 == -9 + x -> x == -9 + 7
 # x == 2 Hence proved -7 % 3 == 2
 print((-7 // 3) * 3 + -7 % 3) # Proof of concept
+
+#------------------------------------------------------------------------------------------------------
+print()
+print()
+a=10
+b=20
+
+add=a+b
+sub=a-b
+mult=a*b
+div=a/b
+rem=a%b
+print(f"addition :{add}\nsubstraction :{sub}\nmultiplication :{mult}\ndivision :{div}\nRemaining :{rem}")
