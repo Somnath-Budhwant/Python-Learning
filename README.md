@@ -48,3 +48,11 @@ Learning Python from scratch before my Python, ML, Data Science and AI course.
 - x += 5 means x = x + 5. Python has no ++, so writing c++ gives SyntaxError
 - Using a name before it exists gives NameError (runtime)
 - Built-in names like sum should not be used as variable names (TypeError: 'int' object is not callable)
+
+## Day 9 (24 Dec 2026)
+- Assignment operators in practice: x += 5, score -= 8 then *= 2, total //= 7 then %= 5
+- Predicted each step before running, and checked the output
+- msg += " Somnath" joins text
+- Using a name before creating it gives NameError (runtime)
+- c++ is a SyntaxError, because Python has no ++ operator
+- Built-in name clash: sum = 30 then sum([1, 2, 3]) gives TypeError: 'int' object is not callable
