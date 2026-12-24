@@ -31,3 +31,20 @@ Learning Python from scratch before my Python, ML, Data Science and AI course.
 - Comments (# and inline)
 - Input and output: input(), print(), sep, end, f-strings
 - input() always returns str
+
+## Day 7 (20 Dec 2026)
+- Comparison operators: ==, !=, >, <, >=, <=
+- = assigns a value to a name, == compares two values and gives True or False
+- Chained comparison: 200 < price < 300
+- Strings compare by character code: "a" is 97, "A" is 65
+- "10" == 10 gives False with no error, "10" > 5 gives TypeError (runtime)
+
+## Day 8 (24 Dec 2026)
+- Logical operators: and, or, not
+- and is True only when both sides are True, or is False only when both are False
+- Short-circuit: False and ... and True or ... stop early, so the right side never runs
+- and / or return one of the values, for example 0 or 5 gives 5, and 5 and 0 gives 0
+- Assignment operators: +=, -=, *=, /=, //=, %=, **=
+- x += 5 means x = x + 5. Python has no ++, so writing c++ gives SyntaxError
+- Using a name before it exists gives NameError (runtime)
+- Built-in names like sum should not be used as variable names (TypeError: 'int' object is not callable)
