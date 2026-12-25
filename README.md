@@ -39,7 +39,7 @@ Learning Python from scratch before my Python, ML, Data Science and AI course.
 - Strings compare by character code: "a" is 97, "A" is 65
 - "10" == 10 gives False with no error, "10" > 5 gives TypeError (runtime)
 
-## Day 8 (24 Dec 2026)
+## Day 8 (21 Dec 2026)
 - Logical operators: and, or, not
 - and is True only when both sides are True, or is False only when both are False
 - Short-circuit: False and ... and True or ... stop early, so the right side never runs
@@ -56,3 +56,8 @@ Learning Python from scratch before my Python, ML, Data Science and AI course.
 - Using a name before creating it gives NameError (runtime)
 - c++ is a SyntaxError, because Python has no ++ operator
 - Built-in name clash: sum = 30 then sum([1, 2, 3]) gives TypeError: 'int' object is not callable
+
+## Day 10 (25 Dec 2026)
+- Membership operators: in, not in (checks values in lists, text, and dictionary keys)
+- Identity operators: is, is not (checks whether two names point to the same object)
+- == compares values, is compares identity
