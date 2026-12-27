@@ -61,3 +61,8 @@ Learning Python from scratch before my Python, ML, Data Science and AI course.
 - Membership operators: in, not in (checks values in lists, text, and dictionary keys)
 - Identity operators: is, is not (checks whether two names point to the same object)
 - == compares values, is compares identity
+
+## Day 11 (27 Dec 2026)
+- if, elif, else: only one branch runs, the first True condition wins
+- elif is checked only when the earlier conditions are False
+- Missing colon is a SyntaxError (compile time)
