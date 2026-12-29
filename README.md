@@ -66,3 +66,10 @@ Learning Python from scratch before my Python, ML, Data Science and AI course.
 - if, elif, else: only one branch runs, the first True condition wins
 - elif is checked only when the earlier conditions are False
 - Missing colon is a SyntaxError (compile time)
+
+## Day 12 (29 Dec 2026)
+- Nested if: an inner if runs only when the outer condition is True
+- Indentation decides which else belongs to which if (nearest if above it at the same level)
+- if a and b is a single-line rewrite of nested ifs, but check if an else is attached
+- elif with and can replace nesting when the cases are a chain, and reads more easily
+- Printed text should be spelled correctly, since the output is what the reader sees
