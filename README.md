@@ -73,3 +73,4 @@ Learning Python from scratch before my Python, ML, Data Science and AI course.
 - if a and b is a single-line rewrite of nested ifs, but check if an else is attached
 - elif with and can replace nesting when the cases are a chain, and reads more easily
 - Printed text should be spelled correctly, since the output is what the reader sees
+- Day 12: nested if and elif
