@@ -74,3 +74,7 @@ Learning Python from scratch before my Python, ML, Data Science and AI course.
 - elif with and can replace nesting when the cases are a chain, and reads more easily
 - Printed text should be spelled correctly, since the output is what the reader sees
 - Day 12: nested if and elif
+
+## Day 13 (30 Dec 2026)
+- Loop : for loop for repeated tasks
+- for loop works on range
